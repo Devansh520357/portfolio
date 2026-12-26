@@ -95,6 +95,6 @@ B.Tech — Computer Science and Engineering
 
 ---
 
-Designed and developed by **Devansh Sinha**
+Designed and developed by **Devansh Sinha**.
 
 ⭐ If you find my work interesting, feel free to star this repository!
